@@ -10,6 +10,11 @@ Projet fil rouge du module M114 — Développement web et génie logiciel (INNIA
 | Prénom NOM | @compte1 | pilote |
 | Prénom NOM | @compte2 | copilote |
 
+Organisation : nous travaillons en binôme pilote / copilote. Le pilote tient le clavier et
+commite ; le copilote relit, anticipe les erreurs et vérifie la grille du TP. Les rôles
+s'inversent à chaque étape importante, et toute modification de `main` passe par une
+pull request relue et approuvée par l'autre membre du binôme.
+
 ## Installer le projet
 
 ```bash
